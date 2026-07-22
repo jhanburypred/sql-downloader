@@ -7,7 +7,6 @@ services:
       VERSION: "2022"
       RAM_SIZE: "3G"
       CORES: "2"
-    devices:
     cap_add:
       - NET_ADMIN
     volumes:
